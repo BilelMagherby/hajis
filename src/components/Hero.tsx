@@ -4,26 +4,28 @@ import { useLanguage } from '../i18n/language';
 // `srcEn` swaps in an English-signage version of a slide when the site is in English.
 const heroImages: { src: string; srcEn?: string; alt: string; altEn: string }[] = [
   {
-    src: '/images/hero-hajis-night.jpg',
-    srcEn: '/images/hero-hajis-night-en.jpg',
-    alt: 'واجهة مقهى هاجس الخارجية ليلاً',
-    altEn: 'The Hajiss café storefront at night',
+    src: '/images/hero-storefront-day-ar.jpg',
+    srcEn: '/images/hero-storefront-day-en.jpg',
+    alt: 'واجهة مقهى هاجس الخارجية نهاراً',
+    altEn: 'The Hajiss café storefront by day',
   },
   {
-    src: '/images/hero-opening-soon-ar.jpg',
-    srcEn: '/images/hero-opening-soon-en.jpg',
+    src: '/images/hero-opening-day-ar.jpg',
+    srcEn: '/images/hero-opening-day-en.jpg',
     alt: 'الافتتاح قريباً — هاجس',
     altEn: 'Opening soon — Hajiss',
   },
   {
-    src: '/images/hero-slide-1.jpeg',
-    alt: 'صالة مقهى هاجس الداخلية وشجرة الزيتون',
-    altEn: 'The Hajiss indoor lounge and olive tree',
+    src: '/images/hero-lounge-day-ar.jpg',
+    srcEn: '/images/hero-lounge-day-en.jpg',
+    alt: 'صالة مقهى هاجس الداخلية المضيئة',
+    altEn: 'The bright Hajiss indoor lounge',
   },
   {
-    src: '/images/hero-slide-2.jpeg',
-    alt: 'ركن منتجات ومعدات قهوة هاجس',
-    altEn: 'The Hajiss coffee products and equipment corner',
+    src: '/images/hero-espresso-corner-ar.jpg',
+    srcEn: '/images/hero-espresso-corner-en.jpg',
+    alt: 'ركن الإسبريسو في هاجس',
+    altEn: 'The Hajiss espresso corner',
   },
 ];
 

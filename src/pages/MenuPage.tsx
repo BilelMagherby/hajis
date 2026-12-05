@@ -26,8 +26,8 @@ export const MenuPage: React.FC<MenuPageProps> = ({ onNavigate, onOpenCookieSett
           className="menu-replacement"
         >
           <img
-          src={t('/images/menu-coming-soon.jpg', '/images/menu-coming-soon-en.jpg')}
-          alt={t('قريباً ترقبوا — هاجس، قهوة وأكثر', 'Stay tuned — Hajiss Coffee, more than a taste')}
+          src={t('/images/menu-opening-soon-ar.jpg', '/images/menu-opening-soon-en.jpg')}
+          alt={t('هاجس — الافتتاح قريباً', 'Hajiss — Opening soon')}
         />
         </div>
       </main>
