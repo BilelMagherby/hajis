@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { useLanguage } from '../i18n/language';
 
 // `srcEn` swaps in an English-signage version of a slide when the site is in English.
-const heroImages: { src: string; srcEn?: string; alt: string; altEn: string }[] = [
+const heroImages: { src: string; srcEn?: string; position?: string; alt: string; altEn: string }[] = [
   {
     src: '/images/hero-storefront-day-ar.jpg',
     srcEn: '/images/hero-storefront-day-en.jpg',
@@ -10,8 +10,10 @@ const heroImages: { src: string; srcEn?: string; alt: string; altEn: string }[] 
     altEn: 'The Hajiss café storefront by day',
   },
   {
-    src: '/images/hero-opening-day-ar.jpg',
-    srcEn: '/images/hero-opening-day-en.jpg',
+    src: '/images/hero-opening-espresso-ar.jpg',
+    srcEn: '/images/hero-opening-espresso-en.jpg',
+    // The wording sits on the left edge of these photos: keep it in view when the frame is narrower.
+    position: 'object-left',
     alt: 'الافتتاح قريباً — هاجس',
     altEn: 'Opening soon — Hajiss',
   },
@@ -60,7 +62,7 @@ export const Hero: React.FC = () => {
             src={image.srcEn ? t(image.src, image.srcEn) : image.src}
             alt={t(image.alt, image.altEn)}
             draggable={false}
-            className={`hero-slide-image absolute inset-0 h-full w-full object-cover object-center brightness-115 contrast-115 saturate-115 transition-opacity duration-1000 ease-in-out ${
+            className={`hero-slide-image absolute inset-0 h-full w-full object-cover ${image.position ?? 'object-center'} brightness-115 contrast-115 saturate-115 transition-opacity duration-1000 ease-in-out ${
               index === currentIndex ? 'opacity-100 z-0' : 'opacity-0 -z-10'
             }`}
           />
