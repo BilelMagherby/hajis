@@ -7,6 +7,7 @@ import { MenuSection } from './components/MenuSection';
 import { VisitSection } from './components/VisitSection';
 import { Footer } from './components/Footer';
 import { LocationMapSection } from './components/LocationMapSection';
+import { CareerSection } from './components/CareerSection';
 import { ContactSection } from './components/ContactSection';
 import { ChatbotWidget } from './components/ChatbotWidget';
 import { CookieConsent } from './components/CookieConsent';
@@ -144,6 +145,9 @@ export const App: React.FC = () => {
 
         {/* 11. Hajiss location */}
         <LocationMapSection />
+
+        {/* Careers */}
+        <CareerSection />
       </main>
 
       {/* 12. Dark Luxury Footer */}
